@@ -156,7 +156,7 @@ at this point either we do get money in the 8-12 digits and become
 like omnipresent in your digital life or we'll just trade
 money and then use it to ruin everybody's life because it's
 what one does when society doesn't work and it doesn't give
-you what you want immediately.
+you what you want immediately despite you've proven to deserve it.
 
 ### See also
 
