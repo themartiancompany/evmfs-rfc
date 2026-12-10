@@ -133,6 +133,12 @@ Search engines inform EVMFS authors we need to write like an XML
 and format it using an IETF tool similar as when writing and compiling
 a LaTex document. We didn't expect any different honestly.
 
+I don't know if this is the place for a comprehensive list of
+the software it had to be written for the EVMFS to work both as
+computer program and a browser application.
+Eventually I have to write looking at the dependency
+graph.
+
 ### Authors note
 
 The development of the Ethereum Virtual Machine File System started
