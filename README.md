@@ -130,6 +130,11 @@ Search engines inform EVMFS authors we need to write like an XML
 and format it using an IETF tool similar as when writing and compiling
 a LaTex document. We didn't expect any different honestly.
 
+### See also
+
+- [Ethereum Virtual Machine File System Ethereum Imprevement Proposal (EIP) draft](
+    https://github.com/themartiancompany/eips/tree/evmfs/EIPS/eip-5555.md).
+
 ## License
 
 The Ethereum Virtual File System Internet Engineering Task Force (IETF) Request
