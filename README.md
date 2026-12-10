@@ -154,7 +154,8 @@ relatives.
 When it's not your family it may be even worse I know, but
 at this point either we do get money in the 8-12 digits and become
 like omnipresent in your digital life or like I don't know,
-I'll just keep writing useful software until I die.
+I'll just keep writing useful software and everybody will keep
+ignoring it until I die.
 
 ### See also
 
