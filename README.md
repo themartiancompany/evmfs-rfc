@@ -153,9 +153,10 @@ you are not financially independent and you get help from
 relatives.
 When it's not your family it may be even worse I know, but
 at this point either we do get money in the 8-12 digits and become
-like omnipresent in your digital life or like I don't know,
-we'll just keep writing useful software and everybody will keep
-ignoring it until this one-man army will disappear.
+like omnipresent in your digital life or we'll just trade
+money and then use it to ruin everybody's life because it's
+what one does when society doesn't work and it doesn't give
+you what you want immediately.
 
 ### See also
 
