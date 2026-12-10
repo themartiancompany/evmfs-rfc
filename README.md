@@ -150,8 +150,8 @@ breaking our neutrality makes us just wanna stop interacting with
 everybody, including family, go to a desert and never meet anybody
 in person ever again because it's just what it happens when
 you are not financially independent and you get help from
-relatives while doing stuff other people I've heard they
-have like salaries in 6-10 digits order of magnitude.
+relatives while doing stuff it's done by people
+in the 6-10 digits salaries or bonuses order of magnitude.
 When it's not your family it may be even worse I know, but
 at this point either we do get money in the 8-12 digits and become
 like omnipresent in your digital life or we'll just trade
