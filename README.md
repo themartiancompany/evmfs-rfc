@@ -158,6 +158,13 @@ money and then use it to ruin everybody's life because it's
 what one does when society doesn't work and it doesn't give
 you what you want immediately despite you've proven to deserve it.
 
+The above may sound like funny but it isn't.
+I mean if you're reading this you're like part of the IETF
+so you are more familiar with people writing internet
+protocols than me. Are others in similar conditions as
+EVMFS authors?
+If yes please, let us know.
+
 ### See also
 
 - [Ethereum Virtual Machine File System Ethereum Imprevement Proposal (EIP) draft](
