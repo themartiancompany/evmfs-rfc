@@ -153,9 +153,8 @@ you are not financially independent and you get help from
 relatives.
 When it's not your family it may be even worse I know, but
 at this point either we do get money in the 8-12 digits and become
-like omnipresent in your digital life or like
-we will prove the world it's better if humans go and find a cheap way to
-use money to make you extinct.
+like omnipresent in your digital life or like I don't know,
+I'll just keep writing useful software until I die.
 
 ### See also
 
