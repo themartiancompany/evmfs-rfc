@@ -136,13 +136,24 @@ a LaTex document. We didn't expect any different honestly.
 ### Authors note
 
 The development of the Ethereum Virtual Machine File System started
-after the authors lost their financial independence and it has
-mainly financed by the authors' family.
+after the authors lost their financial independence and it has been
+mainly sponsored by the authors' family.
 
-Our main statement in this regard it is the intrinsic difficulty
-to properly profit from the protocol without breaking our neutrality
-makes us just wanna stop interacting with everybody, including family
-go to a desert and never meet anybody in person ever again.
+We think it's quite ridiculous our family had to support us
+writing a something it usually comes from billion dollars
+worth corporations. At the same time since no big corporation
+backs it we doubt the IETF will even consider this RFC.
+
+Our main statement in this regard it is the intrinsic length of the
+development process to properly profit from the protocol without
+breaking our neutrality makes us just wanna stop interacting with
+everybody, including family, go to a desert and never meet anybody
+in person ever again because it's just what it happens when
+you are not financially independent and you get help from
+relatives.
+When it's not your family it may be even worse I know, but
+at this point either we do get money in the 8-12 digits or
+we will prove the world it's better humans go.
 
 ### See also
 
