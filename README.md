@@ -133,6 +133,17 @@ Search engines inform EVMFS authors we need to write like an XML
 and format it using an IETF tool similar as when writing and compiling
 a LaTex document. We didn't expect any different honestly.
 
+### Authors note
+
+The development of the Ethereum Virtual Machine File System started
+after the authors lost their financial independence and it has
+mainly financed by the authors' family.
+
+Our main statement in this regard it is the intrinsic difficulty
+to properly profit from the protocol without breaking our neutrality
+makes us just wanna stop interacting with everybody, including family
+go to a desert and never meet anybody in person ever again.
+
 ### See also
 
 - [Ethereum Virtual Machine File System Ethereum Imprevement Proposal (EIP) draft](
