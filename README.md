@@ -137,7 +137,7 @@ a LaTex document. We didn't expect any different honestly.
 
 The development of the Ethereum Virtual Machine File System started
 after the authors lost their financial independence and it has been
-mainly sponsored by the authors' family.
+entirely sponsored by the authors' family.
 
 We think it's quite ridiculous our family had to support us
 writing a something it usually comes from billion dollars
