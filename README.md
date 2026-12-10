@@ -164,7 +164,7 @@ I mean if you're reading this you're like part of the IETF
 so you are more familiar with people writing internet
 protocols than me. Are others in similar conditions as
 EVMFS authors?
-If yes please, let us know.
+If yes, please, let us know.
 
 ### See also
 
