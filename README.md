@@ -26,6 +26,7 @@
 
 # Ethereum Virtual Machine File System (`evmfs`) Internet Engineering Task Force (IETF) Request for Comment (RFC)
 
+<br/>
 <div
    align="center">
   <img
@@ -34,7 +35,8 @@
      align="center"
   />
 </div>
-<br>
+<br/>
+<br/>
 
 This repository contains the Request For Comment (RFC) document which is to be sent to Internet Engineering Task Force
 ([IETF](
