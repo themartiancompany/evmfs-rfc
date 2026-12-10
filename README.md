@@ -152,8 +152,10 @@ in person ever again because it's just what it happens when
 you are not financially independent and you get help from
 relatives.
 When it's not your family it may be even worse I know, but
-at this point either we do get money in the 8-12 digits or
-we will prove the world it's better humans go.
+at this point either we do get money in the 8-12 digits and become
+like omnipresent in your digital life or like
+we will prove the world it's better humans go and find a way to
+use money to make you extinct.
 
 ### See also
 
