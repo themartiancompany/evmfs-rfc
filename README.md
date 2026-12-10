@@ -137,7 +137,7 @@ I don't know if this is the place for a comprehensive list of
 the software it had to be written for the EVMFS to work both as
 computer program and a browser application.
 Eventually I have to write looking at the dependency
-graph.
+graph, in particular for the Javascript version.
 
 ### Authors note
 
