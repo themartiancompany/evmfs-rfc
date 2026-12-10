@@ -24,7 +24,7 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Ethereum Virtual Machine File System (`evmfs`) Request for Comment (RFC)
+# Ethereum Virtual Machine File System (`evmfs`) Internet Engineering Task Force (IETF) Request for Comment (RFC)
 
 <div
    align="center">
